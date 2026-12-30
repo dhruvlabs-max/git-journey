@@ -1,3 +1,7 @@
 six
+<<<<<<< Updated upstream
 1
 1111
+=======
+llkl
+>>>>>>> Stashed changes
